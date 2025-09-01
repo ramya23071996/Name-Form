@@ -1,0 +1,35 @@
+/* src/NameForm.css */
+.form-container {
+  text-align: center;
+  margin-top: 60px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.name-input {
+  padding: 10px;
+  font-size: 1rem;
+  width: 250px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  margin-right: 10px;
+}
+
+.submit-button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.submit-button:hover {
+  background-color: #0056b3;
+}
+
+.name-output {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  color: #333;
+}
